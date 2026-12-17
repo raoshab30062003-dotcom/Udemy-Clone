@@ -1,24 +1,25 @@
-import logo from './logo.svg';
 import './App.css';
+import AI_courses from './components/AI_courses';
+import CourseCarousel from './components/CourseCorousel';
+import Footer from './components/Footer';
+import HeroPageCorousel from './components/HeroPageCorousel';
+import TrendingCarousel from './components/TrendingCourse';
+import RecommendedTopics from './components/RecommendedTopics';
+import Header from './components/Header';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <>
+       <Header/>
+    <div className='App'>
+      <HeroPageCorousel/>
+      <AI_courses/>
+      <CourseCarousel/>
+      <TrendingCarousel/>
+      <RecommendedTopics/> 
+      <Footer/>
     </div>
+    </>
   );
 }
 
